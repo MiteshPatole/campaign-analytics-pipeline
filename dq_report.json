@@ -1,0 +1,18 @@
+{
+  "pipeline_run": "2026-06-14 21:10:20",
+  "dq_score": 98.8,
+  "total_issues": 745,
+  "alerts": [
+    "negative_revenue",
+    "duplicate_events"
+  ],
+  "checks": {
+    "missing_channel": 320,
+    "unknown_customer_id": 180,
+    "negative_revenue": 95,
+    "duplicate_events": 150,
+    "click_without_open": 0
+  },
+  "records_cleaned": 425,
+  "records_loaded": 179725
+}
